@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:30:51.273236Z",
+  "generated_at": "2026-11-01T22:59:44.904519Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6710014?view=books",
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-10-15T22:30:51.273236Z",
+    "checked_at": "2026-11-01T22:59:44.904519Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -79,7 +79,7 @@
           "publication_url": "https://www.scopus.com/sourceid/28468",
           "author_order": "6 of 7",
           "creator": "Putri E.R.M.",
-          "citations": 12
+          "citations": 13
         },
         {
           "id": "a07383ae6b5faf762555",
@@ -474,11 +474,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:35.578138Z"
+      "checked_at": "2026-11-01T22:59:32.929835Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:38.034121Z"
+      "checked_at": "2026-11-01T22:59:35.139004Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -488,19 +488,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:41.160798Z"
+      "checked_at": "2026-11-01T22:59:36.958358Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:45.312085Z"
+      "checked_at": "2026-11-01T22:59:39.624527Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:48.100194Z"
+      "checked_at": "2026-11-01T22:59:41.473982Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:51.273236Z"
+      "checked_at": "2026-11-01T22:59:44.904519Z"
     }
   },
   "manual_baseline": {

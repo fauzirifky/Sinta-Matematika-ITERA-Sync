@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:27:35.422824Z",
+  "generated_at": "2026-11-01T22:56:09.372763Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905?view=books",
@@ -31,18 +31,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 225,
-      "SINTA Score 3Yr": 151,
+      "SINTA Score Overall": 241,
+      "SINTA Score 3Yr": 152,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 225,
-    "sinta_score_3yr": 151,
+    "sinta_score_overall": 241,
+    "sinta_score_3yr": 152,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-10-15T22:27:35.422824Z",
+    "checked_at": "2026-11-01T22:56:09.372763Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -52,7 +52,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 5,
+      "records_collected": 6,
       "public_access_limited": true,
       "records": [
         {
@@ -118,6 +118,19 @@
           "publication_url": "https://www.scopus.com/sourceid/130053",
           "author_order": "1 of 3",
           "creator": "Putra G.",
+          "citations": 0
+        },
+        {
+          "id": "4453fa615310eef86ae3",
+          "title": "Ecological mechanisms and bifurcation dynamics in a mathematical model of African wild dogs",
+          "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105052527686&origin=resultslist",
+          "year": 2027,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905",
+          "classification": "Q1 as Journal",
+          "publication": "Mathematics and Computers in Simulation",
+          "publication_url": "https://www.scopus.com/sourceid/12166",
+          "author_order": "5 of 6",
+          "creator": "Owen L.",
           "citations": 0
         }
       ]
@@ -412,7 +425,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 2,
+      "records_collected": 3,
       "public_access_limited": true,
       "records": [
         {
@@ -436,6 +449,17 @@
           "authors": "Nela Rizka, Dear Michiko Mutiara Noor, Cherlin Andika, Eristia Arfi, Rifky Fauzi, Syatibi Abdurrohrnan, Tia Anezka Laetisia Tanafa, Berlian Dwi Safitri, Mia Syntia Br Sinaga, Tri Anjelly Silalahi, Erika Nur Rahmahdina, Fitri Muzayyanah, Achmad Suryad",
           "publisher": "Itera Press",
           "isbn": "9786347013231"
+        },
+        {
+          "id": "0ef5d21b60b44b78ae4f",
+          "title": "Logika Matematika : Fondasi Penalaran dan Pembuktian Matematis",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Gusrian Putra, Tri Utomo, Aswan Anggun Pribadi",
+          "publisher": "Itera Press",
+          "isbn": "9786347903693"
         }
       ]
     }
@@ -443,11 +467,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:18.725578Z"
+      "checked_at": "2026-11-01T22:55:53.303476Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:22.109840Z"
+      "checked_at": "2026-11-01T22:55:56.706449Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -457,19 +481,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:28.426823Z"
+      "checked_at": "2026-11-01T22:55:58.857248Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:30.428621Z"
+      "checked_at": "2026-11-01T22:56:01.283320Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:32.331830Z"
+      "checked_at": "2026-11-01T22:56:05.633840Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:27:35.422824Z"
+      "checked_at": "2026-11-01T22:56:09.372763Z"
     }
   },
   "manual_baseline": {

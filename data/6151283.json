@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:28:59.870886Z",
+  "generated_at": "2026-11-01T22:58:23.287183Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6151283?view=books",
@@ -31,18 +31,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 526,
+      "SINTA Score Overall": 536,
       "SINTA Score 3Yr": 353,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 526,
+    "sinta_score_overall": 536,
     "sinta_score_3yr": 353,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-10-15T22:28:59.870886Z",
+    "checked_at": "2026-11-01T22:58:23.287183Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -1062,7 +1062,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 2,
+      "records_collected": 3,
       "public_access_limited": true,
       "records": [
         {
@@ -1086,6 +1086,17 @@
           "authors": "Triyana Muliawati, Danni Gathot Harbowo, Gusrian Putra, Lutfi Mardianto, Nugraha Catur Septian Patra, Sri Efrinita Irwan, Khalila Adiba Safa, Nela Rizka, Tri Utomo",
           "publisher": "ITERA Press",
           "isbn": "9786347013170"
+        },
+        {
+          "id": "bb86f71aa3a7a394c09d",
+          "title": "Analisis Data Statistika : Dari Statistika Deskriptif hingga Regresi",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6151283?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Triyana Muliawati, Tiara Shofi Edriani, Nurul Indah Safitri ; Editor: Triyana Muliawati",
+          "publisher": "Itera Press",
+          "isbn": "9786347903723"
         }
       ]
     }
@@ -1093,11 +1104,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:49.615571Z"
+      "checked_at": "2026-11-01T22:58:00.899869Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:52.205589Z"
+      "checked_at": "2026-11-01T22:58:04.749365Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -1107,19 +1118,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:54.255537Z"
+      "checked_at": "2026-11-01T22:58:08.913331Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:56.178013Z"
+      "checked_at": "2026-11-01T22:58:12.993491Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:57.983992Z"
+      "checked_at": "2026-11-01T22:58:17.416845Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:28:59.870886Z"
+      "checked_at": "2026-11-01T22:58:23.287183Z"
     }
   },
   "manual_baseline": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:30:33.853448Z",
+  "generated_at": "2026-11-01T22:59:31.027489Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6700033?view=books",
@@ -37,18 +37,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 200,
-      "SINTA Score 3Yr": 107,
+      "SINTA Score Overall": 202,
+      "SINTA Score 3Yr": 108,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 200,
-    "sinta_score_3yr": 107,
+    "sinta_score_overall": 202,
+    "sinta_score_3yr": 108,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-10-15T22:30:33.853448Z",
+    "checked_at": "2026-11-01T22:59:31.027489Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -350,7 +350,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 5,
+      "records_collected": 6,
       "public_access_limited": true,
       "records": [
         {
@@ -407,6 +407,17 @@
           "authors": "penulis, Wamiliana, Mira Mustika, Dina Eka Nurvazly, Notiragayu",
           "publisher": "CV. Anugrah Utama Raharja",
           "isbn": "9786232115378"
+        },
+        {
+          "id": "3870c56c75cbdc1f7ca8",
+          "title": "Kalkulus peubah banyak",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6700033?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; Editor: Mira Mustika",
+          "publisher": "Itera Press",
+          "isbn": "9786347903792"
         }
       ]
     }
@@ -414,11 +425,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:22.497691Z"
+      "checked_at": "2026-11-01T22:59:18.780688Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:24.321686Z"
+      "checked_at": "2026-11-01T22:59:21.285182Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -428,19 +439,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:27.295230Z"
+      "checked_at": "2026-11-01T22:59:24.578642Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:29.149889Z"
+      "checked_at": "2026-11-01T22:59:26.869483Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:32.142432Z"
+      "checked_at": "2026-11-01T22:59:28.773121Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:30:33.853448Z"
+      "checked_at": "2026-11-01T22:59:31.027489Z"
     }
   },
   "manual_baseline": {

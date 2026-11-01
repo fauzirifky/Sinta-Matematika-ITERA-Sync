@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:31:02.894306Z",
+  "generated_at": "2026-11-01T22:59:46.867889Z",
   "authors_count": 16,
   "authors": [
     {
@@ -8,8 +8,8 @@
       "sinta_id": "6750161",
       "file": "6750161.json",
       "status": "ok",
-      "sinta_score_overall": 404,
-      "sinta_score_3yr": 242,
+      "sinta_score_overall": 420,
+      "sinta_score_3yr": 249,
       "subjects": [
         "Computational Fluid Dynamics",
         "Mathematical Modeling",
@@ -120,20 +120,20 @@
       "sinta_id": "6774905",
       "file": "6774905.json",
       "status": "ok",
-      "sinta_score_overall": 225,
-      "sinta_score_3yr": 151,
+      "sinta_score_overall": 241,
+      "sinta_score_3yr": 152,
       "subjects": [
         "Bifurcation Analysis and Nonlinear Dynamics"
       ],
       "counts": {
-        "scopus": 5,
+        "scopus": 6,
         "garuda": 1,
         "google_scholar": 0,
         "rama": 0,
         "researches": 5,
         "community_services": 2,
         "iprs": 1,
-        "books": 2
+        "books": 3
       }
     },
     {
@@ -221,7 +221,7 @@
         "researches": 6,
         "community_services": 5,
         "iprs": 0,
-        "books": 3
+        "books": 4
       }
     },
     {
@@ -229,7 +229,7 @@
       "sinta_id": "6151283",
       "file": "6151283.json",
       "status": "ok",
-      "sinta_score_overall": 526,
+      "sinta_score_overall": 536,
       "sinta_score_3yr": 353,
       "subjects": [
         "statistika dan machine learning"
@@ -242,7 +242,7 @@
         "researches": 16,
         "community_services": 7,
         "iprs": 3,
-        "books": 2
+        "books": 3
       }
     },
     {
@@ -317,8 +317,8 @@
       "sinta_id": "6700033",
       "file": "6700033.json",
       "status": "ok",
-      "sinta_score_overall": 200,
-      "sinta_score_3yr": 107,
+      "sinta_score_overall": 202,
+      "sinta_score_3yr": 108,
       "subjects": [
         "Teori Optimisasi",
         "Derivative-Free Optimization"
@@ -331,7 +331,7 @@
         "researches": 2,
         "community_services": 4,
         "iprs": 1,
-        "books": 5
+        "books": 6
       }
     },
     {

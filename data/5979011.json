@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-10-15T22:26:48.842230Z",
+  "generated_at": "2026-11-01T22:54:47.422670Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=books",
@@ -60,7 +60,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-10-15T22:26:48.842230Z",
+    "checked_at": "2026-11-01T22:54:47.422670Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -662,11 +662,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:29.619485Z"
+      "checked_at": "2026-11-01T22:54:24.634190Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:33.745597Z"
+      "checked_at": "2026-11-01T22:54:29.070328Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -676,19 +676,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:37.591408Z"
+      "checked_at": "2026-11-01T22:54:33.162212Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:41.213262Z"
+      "checked_at": "2026-11-01T22:54:37.882060Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:44.969250Z"
+      "checked_at": "2026-11-01T22:54:42.466585Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-10-15T22:26:48.842230Z"
+      "checked_at": "2026-11-01T22:54:47.422670Z"
     }
   },
   "manual_baseline": {
