@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:59:46.867889Z",
+  "generated_at": "2026-11-15T23:30:19.474645Z",
   "authors_count": 16,
   "authors": [
     {
@@ -32,14 +32,14 @@
       "sinta_id": "6784215",
       "file": "6784215.json",
       "status": "ok",
-      "sinta_score_overall": 172,
-      "sinta_score_3yr": 129,
+      "sinta_score_overall": 190,
+      "sinta_score_3yr": 144,
       "subjects": [
         "Matematika Terapan"
       ],
       "counts": {
         "scopus": 4,
-        "garuda": 4,
+        "garuda": 9,
         "google_scholar": 0,
         "rama": 0,
         "researches": 8,
@@ -206,8 +206,8 @@
       "sinta_id": "6172406",
       "file": "6172406.json",
       "status": "ok",
-      "sinta_score_overall": 332,
-      "sinta_score_3yr": 250,
+      "sinta_score_overall": 345,
+      "sinta_score_3yr": 251,
       "subjects": [
         "Mathematical Modelling",
         "System control",
@@ -215,7 +215,7 @@
       ],
       "counts": {
         "scopus": 7,
-        "garuda": 7,
+        "garuda": 8,
         "google_scholar": 0,
         "rama": 0,
         "researches": 6,
@@ -250,7 +250,7 @@
       "sinta_id": "6795719",
       "file": "6795719.json",
       "status": "ok",
-      "sinta_score_overall": 173,
+      "sinta_score_overall": 185,
       "sinta_score_3yr": 161,
       "subjects": [
         "Matematika Biologi"

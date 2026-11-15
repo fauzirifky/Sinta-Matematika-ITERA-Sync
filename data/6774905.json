@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:56:09.372763Z",
+  "generated_at": "2026-11-15T23:26:55.577233Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905?view=books",
@@ -26,7 +26,7 @@
     "subject_details": [
       {
         "name": "Bifurcation Analysis and Nonlinear Dynamics",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/130781",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/130781",
         "sinta_subject_id": "130781"
       }
     ],
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:56:09.372763Z",
+    "checked_at": "2026-11-15T23:26:55.577233Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -467,11 +467,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:53.303476Z"
+      "checked_at": "2026-11-15T23:26:33.469245Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:56.706449Z"
+      "checked_at": "2026-11-15T23:26:37.362161Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -481,19 +481,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:58.857248Z"
+      "checked_at": "2026-11-15T23:26:41.292513Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:01.283320Z"
+      "checked_at": "2026-11-15T23:26:46.792320Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:05.633840Z"
+      "checked_at": "2026-11-15T23:26:51.324230Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:09.372763Z"
+      "checked_at": "2026-11-15T23:26:55.577233Z"
     }
   },
   "manual_baseline": {

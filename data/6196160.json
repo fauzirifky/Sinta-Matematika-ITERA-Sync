@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:56:44.520637Z",
+  "generated_at": "2026-11-15T23:27:20.281966Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6196160?view=books",
@@ -26,7 +26,7 @@
     "subject_details": [
       {
         "name": "Aljabar",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/2598",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/2598",
         "sinta_subject_id": "2598"
       }
     ],
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:56:44.520637Z",
+    "checked_at": "2026-11-15T23:27:20.281966Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -623,11 +623,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:14.170823Z"
+      "checked_at": "2026-11-15T23:27:00.195065Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:35.049288Z"
+      "checked_at": "2026-11-15T23:27:04.349969Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -637,19 +637,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:37.277069Z"
+      "checked_at": "2026-11-15T23:27:08.372629Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:39.654549Z"
+      "checked_at": "2026-11-15T23:27:12.321006Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:42.393965Z"
+      "checked_at": "2026-11-15T23:27:16.329866Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:44.520637Z"
+      "checked_at": "2026-11-15T23:27:20.281966Z"
     }
   },
   "manual_baseline": {

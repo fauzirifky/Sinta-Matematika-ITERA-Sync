@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:57:59.042898Z",
+  "generated_at": "2026-11-15T23:28:26.109370Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6172406?view=books",
@@ -28,33 +28,33 @@
     "subject_details": [
       {
         "name": "Mathematical Modelling",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/32198",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/32198",
         "sinta_subject_id": "32198"
       },
       {
         "name": "System control",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/41341",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/41341",
         "sinta_subject_id": "41341"
       },
       {
         "name": "Applied Mathematics",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/5059",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/5059",
         "sinta_subject_id": "5059"
       }
     ],
     "scores": {
-      "SINTA Score Overall": 332,
-      "SINTA Score 3Yr": 250,
+      "SINTA Score Overall": 345,
+      "SINTA Score 3Yr": 251,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 332,
-    "sinta_score_3yr": 250,
+    "sinta_score_overall": 345,
+    "sinta_score_3yr": 251,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:57:59.042898Z",
+    "checked_at": "2026-11-15T23:28:26.109370Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -165,7 +165,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 7,
+      "records_collected": 8,
       "public_access_limited": true,
       "records": [
         {
@@ -258,6 +258,19 @@
           "author_order": "1 of 2",
           "creator": null,
           "citations": 1024127
+        },
+        {
+          "id": "31f1e989a27d38dccbfe",
+          "title": "Kontrol Optimal pada Model PredatorâPrey dengan Respons Fungsional Holling Tipe II untuk Pengendalian Hama Berbasis Predator Alami",
+          "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6820473",
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6172406?view=garuda",
+          "classification": "Accred : Unknown",
+          "publication": "Indonesian Journal of Applied Mathematics Vol. 6 No. 2 (2026): Indonesian Journal of Applied Mathematics Vol. 6 No. 2 October Chapter25-38",
+          "publication_url": "https://garuda.kemdiktisaintek.go.id/journal/view/32741",
+          "author_order": "1 of 3",
+          "creator": null,
+          "citations": 1035472
         }
       ]
     },
@@ -654,9 +667,9 @@
           "year": 2026,
           "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6172406?view=books",
           "category": "BUKU AJAR",
-          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; Editor: Mira Mustika",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; editor, Mira Mustika, Harits Setyawan",
           "publisher": "Itera Press",
-          "isbn": "9786347903792"
+          "isbn": "9786347903808"
         }
       ]
     }
@@ -664,11 +677,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:37.780925Z"
+      "checked_at": "2026-11-15T23:28:16.274258Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:49.847061Z"
+      "checked_at": "2026-11-15T23:28:18.219975Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -678,19 +691,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:51.985028Z"
+      "checked_at": "2026-11-15T23:28:20.145003Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:54.047035Z"
+      "checked_at": "2026-11-15T23:28:22.123081Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:56.712188Z"
+      "checked_at": "2026-11-15T23:28:24.092002Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:59.042898Z"
+      "checked_at": "2026-11-15T23:28:26.109370Z"
     }
   },
   "manual_baseline": {

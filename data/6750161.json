@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:54:04.610264Z",
+  "generated_at": "2026-11-15T23:24:50.038330Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6750161?view=books",
@@ -29,22 +29,22 @@
     "subject_details": [
       {
         "name": "Computational Fluid Dynamics",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/13989",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/13989",
         "sinta_subject_id": "13989"
       },
       {
         "name": "Mathematical Modeling",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/32190",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/32190",
         "sinta_subject_id": "32190"
       },
       {
         "name": "Numerical Methods",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/37974",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/37974",
         "sinta_subject_id": "37974"
       },
       {
         "name": "Computational Mathematics",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/14053",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/14053",
         "sinta_subject_id": "14053"
       }
     ],
@@ -60,7 +60,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:54:04.610264Z",
+    "checked_at": "2026-11-15T23:24:50.038330Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -1000,11 +1000,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:53:38.685188Z"
+      "checked_at": "2026-11-15T23:24:38.410912Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:53:43.656891Z"
+      "checked_at": "2026-11-15T23:24:41.121124Z"
     },
     "google_scholar": {
       "status": "ok",
@@ -1015,19 +1015,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:53:47.916371Z"
+      "checked_at": "2026-11-15T23:24:43.874702Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:53:55.201859Z"
+      "checked_at": "2026-11-15T23:24:46.125536Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:00.557407Z"
+      "checked_at": "2026-11-15T23:24:48.055930Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:04.610264Z"
+      "checked_at": "2026-11-15T23:24:50.038330Z"
     },
     "metrics": {
       "status": "ok",

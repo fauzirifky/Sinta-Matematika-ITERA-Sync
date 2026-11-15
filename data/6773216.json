@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:57:35.774949Z",
+  "generated_at": "2026-11-15T23:28:12.447299Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6773216?view=books",
@@ -26,7 +26,7 @@
     "subject_details": [
       {
         "name": "Matematika",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/45532",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/45532",
         "sinta_subject_id": "45532"
       }
     ],
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:57:35.774949Z",
+    "checked_at": "2026-11-15T23:28:12.447299Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -526,11 +526,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:15.570425Z"
+      "checked_at": "2026-11-15T23:27:51.554846Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:27.386462Z"
+      "checked_at": "2026-11-15T23:27:55.589998Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -540,19 +540,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:29.491642Z"
+      "checked_at": "2026-11-15T23:27:59.764046Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:31.620472Z"
+      "checked_at": "2026-11-15T23:28:03.554901Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:33.652175Z"
+      "checked_at": "2026-11-15T23:28:08.257119Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:35.774949Z"
+      "checked_at": "2026-11-15T23:28:12.447299Z"
     }
   },
   "manual_baseline": {

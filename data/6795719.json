@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:58:47.447978Z",
+  "generated_at": "2026-11-15T23:28:51.108084Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6795719?view=books",
@@ -26,23 +26,23 @@
     "subject_details": [
       {
         "name": "Matematika Biologi",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/31464",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/31464",
         "sinta_subject_id": "31464"
       }
     ],
     "scores": {
-      "SINTA Score Overall": 173,
+      "SINTA Score Overall": 185,
       "SINTA Score 3Yr": 161,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 173,
+    "sinta_score_overall": 185,
     "sinta_score_3yr": 161,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:58:47.447978Z",
+    "checked_at": "2026-11-15T23:28:51.108084Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -541,11 +541,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:27.375053Z"
+      "checked_at": "2026-11-15T23:28:40.809063Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:31.115681Z"
+      "checked_at": "2026-11-15T23:28:42.836546Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -555,19 +555,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:35.008433Z"
+      "checked_at": "2026-11-15T23:28:44.831819Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:39.635899Z"
+      "checked_at": "2026-11-15T23:28:46.761098Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:43.480542Z"
+      "checked_at": "2026-11-15T23:28:49.042542Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:47.447978Z"
+      "checked_at": "2026-11-15T23:28:51.108084Z"
     }
   },
   "manual_baseline": {

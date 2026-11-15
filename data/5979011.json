@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:54:47.422670Z",
+  "generated_at": "2026-11-15T23:25:38.886858Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=books",
@@ -29,22 +29,22 @@
     "subject_details": [
       {
         "name": "Matematika Keuangan",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/31518",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/31518",
         "sinta_subject_id": "31518"
       },
       {
         "name": "Optimasi",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/39250",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/39250",
         "sinta_subject_id": "39250"
       },
       {
         "name": "Analisis Diferensial",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/49398",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/49398",
         "sinta_subject_id": "49398"
       },
       {
         "name": "Analisis Numerik",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/2902",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/2902",
         "sinta_subject_id": "2902"
       }
     ],
@@ -60,7 +60,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:54:47.422670Z",
+    "checked_at": "2026-11-15T23:25:38.886858Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -662,11 +662,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:24.634190Z"
+      "checked_at": "2026-11-15T23:25:12.984937Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:29.070328Z"
+      "checked_at": "2026-11-15T23:25:17.717685Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -676,19 +676,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:33.162212Z"
+      "checked_at": "2026-11-15T23:25:22.293468Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:37.882060Z"
+      "checked_at": "2026-11-15T23:25:28.000613Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:42.466585Z"
+      "checked_at": "2026-11-15T23:25:33.478929Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:54:47.422670Z"
+      "checked_at": "2026-11-15T23:25:38.886858Z"
     }
   },
   "manual_baseline": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:55:48.468260Z",
+  "generated_at": "2026-11-15T23:26:29.466720Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6784227?view=books",
@@ -29,22 +29,22 @@
     "subject_details": [
       {
         "name": "Operation Research",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/39086",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/39086",
         "sinta_subject_id": "39086"
       },
       {
         "name": "Game Theory",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/9916",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/9916",
         "sinta_subject_id": "9916"
       },
       {
         "name": "Optimization",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/39288",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/39288",
         "sinta_subject_id": "39288"
       },
       {
         "name": "Multi-Objective Optimization",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/127775",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/127775",
         "sinta_subject_id": "127775"
       }
     ],
@@ -60,7 +60,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:55:48.468260Z",
+    "checked_at": "2026-11-15T23:26:29.466720Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -628,11 +628,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:26.949316Z"
+      "checked_at": "2026-11-15T23:26:08.499906Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:31.093858Z"
+      "checked_at": "2026-11-15T23:26:12.840286Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -642,19 +642,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:35.318584Z"
+      "checked_at": "2026-11-15T23:26:17.013132Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:39.989601Z"
+      "checked_at": "2026-11-15T23:26:21.482557Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:44.107452Z"
+      "checked_at": "2026-11-15T23:26:25.507152Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:55:48.468260Z"
+      "checked_at": "2026-11-15T23:26:29.466720Z"
     }
   },
   "manual_baseline": {

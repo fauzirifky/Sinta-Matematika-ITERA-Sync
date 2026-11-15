@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:58:23.287183Z",
+  "generated_at": "2026-11-15T23:28:38.209751Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6151283?view=books",
@@ -26,7 +26,7 @@
     "subject_details": [
       {
         "name": "statistika dan machine learning",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/100648",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/100648",
         "sinta_subject_id": "100648"
       }
     ],
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:58:23.287183Z",
+    "checked_at": "2026-11-15T23:28:38.209751Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -1104,11 +1104,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:00.899869Z"
+      "checked_at": "2026-11-15T23:28:28.108502Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:04.749365Z"
+      "checked_at": "2026-11-15T23:28:30.201952Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -1118,19 +1118,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:08.913331Z"
+      "checked_at": "2026-11-15T23:28:32.246488Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:12.993491Z"
+      "checked_at": "2026-11-15T23:28:34.198379Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:17.416845Z"
+      "checked_at": "2026-11-15T23:28:36.233901Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:23.287183Z"
+      "checked_at": "2026-11-15T23:28:38.209751Z"
     }
   },
   "manual_baseline": {

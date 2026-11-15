@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:59:16.835351Z",
+  "generated_at": "2026-11-15T23:29:39.841033Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6166565?view=books",
@@ -28,17 +28,17 @@
     "subject_details": [
       {
         "name": "mathematical oncology",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/109031",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/109031",
         "sinta_subject_id": "109031"
       },
       {
         "name": "perturbation techniques",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/109032",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/109032",
         "sinta_subject_id": "109032"
       },
       {
         "name": "applied mathematics",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/5059",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/5059",
         "sinta_subject_id": "5059"
       }
     ],
@@ -54,7 +54,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:59:16.835351Z",
+    "checked_at": "2026-11-15T23:29:39.841033Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -696,11 +696,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:07.188883Z"
+      "checked_at": "2026-11-15T23:29:20.232659Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:09.319363Z"
+      "checked_at": "2026-11-15T23:29:24.230703Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -710,19 +710,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:11.318323Z"
+      "checked_at": "2026-11-15T23:29:27.853113Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:13.246648Z"
+      "checked_at": "2026-11-15T23:29:32.011366Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:15.064563Z"
+      "checked_at": "2026-11-15T23:29:35.907228Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:16.835351Z"
+      "checked_at": "2026-11-15T23:29:39.841033Z"
     }
   },
   "manual_baseline": {

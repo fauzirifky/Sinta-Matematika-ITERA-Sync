@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:59:05.253832Z",
+  "generated_at": "2026-11-15T23:29:15.363139Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6653329?view=books",
@@ -28,17 +28,17 @@
     "subject_details": [
       {
         "name": "algebra",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/2526",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/2526",
         "sinta_subject_id": "2526"
       },
       {
         "name": "applied algebra",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/4921",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/4921",
         "sinta_subject_id": "4921"
       },
       {
         "name": "computational science",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/14101",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/14101",
         "sinta_subject_id": "14101"
       }
     ],
@@ -54,7 +54,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:59:05.253832Z",
+    "checked_at": "2026-11-15T23:29:15.363139Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -462,11 +462,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:51.276774Z"
+      "checked_at": "2026-11-15T23:28:53.079322Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:56.698018Z"
+      "checked_at": "2026-11-15T23:28:57.426693Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -476,19 +476,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:58:58.781093Z"
+      "checked_at": "2026-11-15T23:29:01.471907Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:00.965726Z"
+      "checked_at": "2026-11-15T23:29:06.525749Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:03.097358Z"
+      "checked_at": "2026-11-15T23:29:11.562166Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:59:05.253832Z"
+      "checked_at": "2026-11-15T23:29:15.363139Z"
     }
   },
   "manual_baseline": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-01T22:57:11.027028Z",
+  "generated_at": "2026-11-15T23:27:47.247702Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6693907?view=books",
@@ -28,17 +28,17 @@
     "subject_details": [
       {
         "name": "traffic flow analysis",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/51367",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/51367",
         "sinta_subject_id": "51367"
       },
       {
         "name": "numerical solution",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/51309",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/51309",
         "sinta_subject_id": "51309"
       },
       {
         "name": "differential equation",
-        "url": "https://sinta.kemdiktisaintek.go.id/subjects/detail/18565",
+        "url": "https://sinta.kemdiktisaintek.go.id//subjects/detail/18565",
         "sinta_subject_id": "18565"
       }
     ],
@@ -54,7 +54,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-01T22:57:11.027028Z",
+    "checked_at": "2026-11-15T23:27:47.247702Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -149,7 +149,7 @@
           "year": 2021,
           "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6693907?view=garuda",
           "classification": "Accred : Unknown",
-          "publication": "Indonesian Journal of Applied Mathematics Vol 1 No 2 (2021): Indonesian Journal of Applied Mathematics Vol. 1 No. 2 April Chapter51-60",
+          "publication": "Indonesian Journal of Applied Mathematics Vol. 1 No. 2 (2021): Indonesian Journal of Applied Mathematics Vol. 1 No. 2 April Chapter51-60",
           "publication_url": "https://garuda.kemdiktisaintek.go.id/journal/view/32741",
           "author_order": "3 of 3",
           "creator": null,
@@ -616,11 +616,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:46.627602Z"
+      "checked_at": "2026-11-15T23:27:24.132538Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:50.802253Z"
+      "checked_at": "2026-11-15T23:27:28.555736Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -630,19 +630,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:56:55.552614Z"
+      "checked_at": "2026-11-15T23:27:33.173109Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:00.615954Z"
+      "checked_at": "2026-11-15T23:27:37.769822Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:05.453381Z"
+      "checked_at": "2026-11-15T23:27:42.647120Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-01T22:57:11.027028Z"
+      "checked_at": "2026-11-15T23:27:47.247702Z"
     }
   },
   "manual_baseline": {
