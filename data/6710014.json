@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:30:17.529194Z",
+  "generated_at": "2026-12-02T15:45:12.072998Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6710014?view=books",
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:30:17.529194Z",
+    "checked_at": "2026-12-02T15:45:12.072998Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -79,7 +79,7 @@
           "publication_url": "https://www.scopus.com/sourceid/28468",
           "author_order": "6 of 7",
           "creator": "Putri E.R.M.",
-          "citations": 13
+          "citations": 14
         },
         {
           "id": "a07383ae6b5faf762555",
@@ -421,7 +421,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 4,
+      "records_collected": 5,
       "public_access_limited": true,
       "records": [
         {
@@ -467,6 +467,17 @@
           "authors": "Triyana Muliawati, Danni Gathot Harbowo, Gusrian Putra, Lutfi Mardianto, Nugraha Catur Septian Patra, Sri Efrinita Irwan, Khalila Adiba Safa, Nela Rizka, Tri Utomo",
           "publisher": "ITERA Press",
           "isbn": "9786347013170"
+        },
+        {
+          "id": "3870c56c75cbdc1f7ca8",
+          "title": "Kalkulus peubah banyak",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6710014?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; editor, Mira Mustika, Harits Setyawan",
+          "publisher": "Itera Press",
+          "isbn": "9786347903808"
         }
       ]
     }
@@ -474,11 +485,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:07.658220Z"
+      "checked_at": "2026-12-02T15:45:02.083323Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:09.513243Z"
+      "checked_at": "2026-12-02T15:45:04.100122Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -488,19 +499,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:11.565927Z"
+      "checked_at": "2026-12-02T15:45:06.115377Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:13.760905Z"
+      "checked_at": "2026-12-02T15:45:08.046513Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:15.712292Z"
+      "checked_at": "2026-12-02T15:45:10.071759Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:17.529194Z"
+      "checked_at": "2026-12-02T15:45:12.072998Z"
     }
   },
   "manual_baseline": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:28:51.108084Z",
+  "generated_at": "2026-12-02T15:43:57.502632Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6795719?view=books",
@@ -31,18 +31,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 185,
-      "SINTA Score 3Yr": 161,
+      "SINTA Score Overall": 198,
+      "SINTA Score 3Yr": 163,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 185,
-    "sinta_score_3yr": 161,
+    "sinta_score_overall": 198,
+    "sinta_score_3yr": 163,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:28:51.108084Z",
+    "checked_at": "2026-12-02T15:43:57.502632Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -52,7 +52,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 4,
+      "records_collected": 5,
       "public_access_limited": true,
       "records": [
         {
@@ -106,6 +106,19 @@
           "author_order": "4 of 4",
           "creator": "Khumaeroh M.S.",
           "citations": 1
+        },
+        {
+          "id": "4a26f5c23564b7a59bd8",
+          "title": "BIFURCATION ANALYSIS OF A VIRUS TRANSMISSION MODEL CONSIDERING THE BASIC REPRODUCTION NUMBER AND DENGUE VIRUS TRANSMISSION RATE IN SOUTH LAMPUNG",
+          "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105056167475&origin=resultslist",
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6795719",
+          "classification": "Q4 as Journal",
+          "publication": "Far East Journal of Mathematical Sciences",
+          "publication_url": "https://www.scopus.com/sourceid/17900156722",
+          "author_order": "0 of 3",
+          "creator": "Putra G.",
+          "citations": 0
         }
       ]
     },
@@ -510,7 +523,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 2,
+      "records_collected": 3,
       "public_access_limited": true,
       "records": [
         {
@@ -534,6 +547,17 @@
           "authors": "Nela Rizka, Dear Michiko Mutiara Noor, Cherlin Andika, Eristia Arfi, Rifky Fauzi, Syatibi Abdurrohrnan, Tia Anezka Laetisia Tanafa, Berlian Dwi Safitri, Mia Syntia Br Sinaga, Tri Anjelly Silalahi, Erika Nur Rahmahdina, Fitri Muzayyanah, Achmad Suryad",
           "publisher": "Itera Press",
           "isbn": "9786347013231"
+        },
+        {
+          "id": "3870c56c75cbdc1f7ca8",
+          "title": "Kalkulus peubah banyak",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6795719?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; editor, Mira Mustika, Harits Setyawan",
+          "publisher": "Itera Press",
+          "isbn": "9786347903792"
         }
       ]
     }
@@ -541,11 +565,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:40.809063Z"
+      "checked_at": "2026-12-02T15:43:36.777045Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:42.836546Z"
+      "checked_at": "2026-12-02T15:43:40.697499Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -555,19 +579,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:44.831819Z"
+      "checked_at": "2026-12-02T15:43:45.532456Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:46.761098Z"
+      "checked_at": "2026-12-02T15:43:48.902602Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:49.042542Z"
+      "checked_at": "2026-12-02T15:43:53.085139Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:51.108084Z"
+      "checked_at": "2026-12-02T15:43:57.502632Z"
     }
   },
   "manual_baseline": {

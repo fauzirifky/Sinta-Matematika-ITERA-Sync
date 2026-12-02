@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:28:38.209751Z",
+  "generated_at": "2026-12-02T15:43:34.608722Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6151283?view=books",
@@ -42,7 +42,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:28:38.209751Z",
+    "checked_at": "2026-12-02T15:43:34.608722Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -105,7 +105,7 @@
           "publication_url": "https://www.scopus.com/sourceid/19900195068",
           "author_order": "2 of 2",
           "creator": "Harbowo D.G.",
-          "citations": 2
+          "citations": 3
         },
         {
           "id": "763d684980ce474ee1b2",
@@ -1104,11 +1104,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:28.108502Z"
+      "checked_at": "2026-12-02T15:43:23.277240Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:30.201952Z"
+      "checked_at": "2026-12-02T15:43:25.457444Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -1118,19 +1118,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:32.246488Z"
+      "checked_at": "2026-12-02T15:43:28.311059Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:34.198379Z"
+      "checked_at": "2026-12-02T15:43:30.338133Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:36.233901Z"
+      "checked_at": "2026-12-02T15:43:32.688932Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:28:38.209751Z"
+      "checked_at": "2026-12-02T15:43:34.608722Z"
     }
   },
   "manual_baseline": {

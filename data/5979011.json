@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:25:38.886858Z",
+  "generated_at": "2026-12-02T15:40:58.467790Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=books",
@@ -49,18 +49,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 571,
-      "SINTA Score 3Yr": 238,
+      "SINTA Score Overall": 624,
+      "SINTA Score 3Yr": 259,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 571,
-    "sinta_score_3yr": 238,
+    "sinta_score_overall": 624,
+    "sinta_score_3yr": 259,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:25:38.886858Z",
+    "checked_at": "2026-12-02T15:40:58.467790Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -234,7 +234,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 4,
+      "records_collected": 7,
       "public_access_limited": true,
       "records": [
         {
@@ -288,6 +288,45 @@
           "author_order": "1 of 1",
           "creator": null,
           "citations": 1014710
+        },
+        {
+          "id": "19e4378b46e6edbbceb2",
+          "title": "Insurance Portfolio Valuation under Market Jumps: A Framework Combining Kou Jump-Diffusion Forecasting and Dynamic CPPI Hedging",
+          "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6768721",
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=garuda",
+          "classification": "Accred : Sinta 3",
+          "publication": "Jurnal Matematika, Statistika dan Komputasi Vol. 23 No. 1 (2026): September 20267-19",
+          "publication_url": "https://garuda.kemdiktisaintek.go.id/journal/view/2164",
+          "author_order": "4 of 4",
+          "creator": null,
+          "citations": 1020956
+        },
+        {
+          "id": "ee692d4cdb25ac0d14f1",
+          "title": "Optimalisasi Portofolio Saham Berbasis Green Economy: Analisis Sharpe Ratio, Treynor Ratio, Jensenâs Alpha, dan Korelasi ESG Score",
+          "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5923053",
+          "year": 2025,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=garuda",
+          "classification": "Accred : Sinta 4",
+          "publication": "Indonesian Journal of Applied Mathematics Vol. 5 No. 2 (2025): Indonesian Journal of Applied Mathematics Vol. 5 No. 2 October Chapter40-50",
+          "publication_url": "https://garuda.kemdiktisaintek.go.id/journal/view/32741",
+          "author_order": "1 of 2",
+          "creator": null,
+          "citations": 1035472
+        },
+        {
+          "id": "3c83be3651f42a78632d",
+          "title": "Optimasi Portofolio Berdasarkan Model Mean-Variance dengan menggunakan Lagrange Multiplier pada saham IDX30",
+          "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4839022",
+          "year": 2024,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=garuda",
+          "classification": "Accred : Sinta 4",
+          "publication": "Indonesian Journal of Applied Mathematics Vol. 4 No. 2 (2024): Indonesian Journal of Applied Mathematics Vol. 4 No. 2 October Chapter38-46",
+          "publication_url": "https://garuda.kemdiktisaintek.go.id/journal/view/32741",
+          "author_order": "2 of 3",
+          "creator": null,
+          "citations": 1035472
         }
       ]
     },
@@ -598,7 +637,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 5,
+      "records_collected": 6,
       "public_access_limited": true,
       "records": [
         {
@@ -655,6 +694,17 @@
           "authors": "Werry Febrianti ; editor, Harits Setyawan",
           "publisher": "Itera Press",
           "isbn": "9786347903365"
+        },
+        {
+          "id": "3870c56c75cbdc1f7ca8",
+          "title": "Kalkulus peubah banyak",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/5979011?view=books",
+          "category": "BUKU AJAR",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; editor, Mira Mustika, Harits Setyawan",
+          "publisher": "Itera Press",
+          "isbn": "9786347903792"
         }
       ]
     }
@@ -662,11 +712,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:12.984937Z"
+      "checked_at": "2026-12-02T15:40:32.532204Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:17.717685Z"
+      "checked_at": "2026-12-02T15:40:37.689379Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -676,19 +726,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:22.293468Z"
+      "checked_at": "2026-12-02T15:40:43.422587Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:28.000613Z"
+      "checked_at": "2026-12-02T15:40:48.398132Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:33.478929Z"
+      "checked_at": "2026-12-02T15:40:53.445547Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:25:38.886858Z"
+      "checked_at": "2026-12-02T15:40:58.467790Z"
     }
   },
   "manual_baseline": {

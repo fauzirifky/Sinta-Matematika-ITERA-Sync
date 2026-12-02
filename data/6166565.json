@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:29:39.841033Z",
+  "generated_at": "2026-12-02T15:44:44.941565Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6166565?view=books",
@@ -54,7 +54,7 @@
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:29:39.841033Z",
+    "checked_at": "2026-12-02T15:44:44.941565Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -643,7 +643,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 4,
+      "records_collected": 5,
       "public_access_limited": true,
       "records": [
         {
@@ -689,6 +689,17 @@
           "authors": "Nela Rizka, Dear Michiko Mutiara Noor, Cherlin Andika, Eristia Arfi, Rifky Fauzi, Syatibi Abdurrohrnan, Tia Anezka Laetisia Tanafa, Berlian Dwi Safitri, Mia Syntia Br Sinaga, Tri Anjelly Silalahi, Erika Nur Rahmahdina, Fitri Muzayyanah, Achmad Suryad",
           "publisher": "Itera Press",
           "isbn": "9786347013231"
+        },
+        {
+          "id": "656f0dcf5e4c938efcca",
+          "title": "Matematika dasar : konsep, teori, dan aplikasi",
+          "url": null,
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6166565?view=books",
+          "category": "LAINNYA",
+          "authors": "penulis, Ernawati, S.Pd., M.Pd., Dr. Andi Patimbangi, S.Pd., M.Pd., Rezki Ramdani, S.Pd., M.Pd., Vivi Rosida, S.Pd., M.Pd., Ikhbariaty Kautsar Qadry, S.Pd., M.Pd. [dan 8 lainnya] ; editor, Weni Yuliani, S.Si., M.M., C.Ed., Fera Malta, S.TP.",
+          "publisher": "Lingkar Edukasi Indonesia",
+          "isbn": "9786342880470"
         }
       ]
     }
@@ -696,11 +707,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:20.232659Z"
+      "checked_at": "2026-12-02T15:44:25.657975Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:24.230703Z"
+      "checked_at": "2026-12-02T15:44:30.132779Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -710,19 +721,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:27.853113Z"
+      "checked_at": "2026-12-02T15:44:34.163855Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:32.011366Z"
+      "checked_at": "2026-12-02T15:44:37.614759Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:35.907228Z"
+      "checked_at": "2026-12-02T15:44:41.366018Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:39.841033Z"
+      "checked_at": "2026-12-02T15:44:44.941565Z"
     }
   },
   "manual_baseline": {

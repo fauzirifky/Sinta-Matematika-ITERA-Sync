@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:30:19.474645Z",
+  "generated_at": "2026-12-02T15:45:14.325729Z",
   "authors_count": 16,
   "authors": [
     {
@@ -32,7 +32,7 @@
       "sinta_id": "6784215",
       "file": "6784215.json",
       "status": "ok",
-      "sinta_score_overall": 190,
+      "sinta_score_overall": 191,
       "sinta_score_3yr": 144,
       "subjects": [
         "Matematika Terapan"
@@ -53,8 +53,8 @@
       "sinta_id": "5979011",
       "file": "5979011.json",
       "status": "ok",
-      "sinta_score_overall": 571,
-      "sinta_score_3yr": 238,
+      "sinta_score_overall": 624,
+      "sinta_score_3yr": 259,
       "subjects": [
         "Matematika Keuangan",
         "Optimasi",
@@ -63,13 +63,13 @@
       ],
       "counts": {
         "scopus": 12,
-        "garuda": 4,
+        "garuda": 7,
         "google_scholar": 0,
         "rama": 0,
         "researches": 6,
         "community_services": 3,
         "iprs": 1,
-        "books": 5
+        "books": 6
       }
     },
     {
@@ -120,13 +120,13 @@
       "sinta_id": "6774905",
       "file": "6774905.json",
       "status": "ok",
-      "sinta_score_overall": 241,
-      "sinta_score_3yr": 152,
+      "sinta_score_overall": 257,
+      "sinta_score_3yr": 153,
       "subjects": [
         "Bifurcation Analysis and Nonlinear Dynamics"
       ],
       "counts": {
-        "scopus": 6,
+        "scopus": 7,
         "garuda": 1,
         "google_scholar": 0,
         "rama": 0,
@@ -206,7 +206,7 @@
       "sinta_id": "6172406",
       "file": "6172406.json",
       "status": "ok",
-      "sinta_score_overall": 345,
+      "sinta_score_overall": 353,
       "sinta_score_3yr": 251,
       "subjects": [
         "Mathematical Modelling",
@@ -250,20 +250,20 @@
       "sinta_id": "6795719",
       "file": "6795719.json",
       "status": "ok",
-      "sinta_score_overall": 185,
-      "sinta_score_3yr": 161,
+      "sinta_score_overall": 198,
+      "sinta_score_3yr": 163,
       "subjects": [
         "Matematika Biologi"
       ],
       "counts": {
-        "scopus": 4,
+        "scopus": 5,
         "garuda": 3,
         "google_scholar": 0,
         "rama": 0,
         "researches": 7,
         "community_services": 3,
         "iprs": 0,
-        "books": 2
+        "books": 3
       }
     },
     {
@@ -309,7 +309,7 @@
         "researches": 6,
         "community_services": 6,
         "iprs": 3,
-        "books": 4
+        "books": 5
       }
     },
     {
@@ -317,7 +317,7 @@
       "sinta_id": "6700033",
       "file": "6700033.json",
       "status": "ok",
-      "sinta_score_overall": 202,
+      "sinta_score_overall": 222,
       "sinta_score_3yr": 108,
       "subjects": [
         "Teori Optimisasi",
@@ -352,7 +352,7 @@
         "researches": 4,
         "community_services": 1,
         "iprs": 0,
-        "books": 4
+        "books": 5
       }
     }
   ]

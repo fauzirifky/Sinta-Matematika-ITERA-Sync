@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:26:55.577233Z",
+  "generated_at": "2026-12-02T15:42:00.364992Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905?view=books",
@@ -31,18 +31,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 241,
-      "SINTA Score 3Yr": 152,
+      "SINTA Score Overall": 257,
+      "SINTA Score 3Yr": 153,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 241,
-    "sinta_score_3yr": 152,
+    "sinta_score_overall": 257,
+    "sinta_score_3yr": 153,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:26:55.577233Z",
+    "checked_at": "2026-12-02T15:42:00.364992Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -52,7 +52,7 @@
       "scope": "public_first_page_plus_preserved_records",
       "pages_collected": 1,
       "reported_total": null,
-      "records_collected": 6,
+      "records_collected": 7,
       "public_access_limited": true,
       "records": [
         {
@@ -118,7 +118,7 @@
           "publication_url": "https://www.scopus.com/sourceid/130053",
           "author_order": "1 of 3",
           "creator": "Putra G.",
-          "citations": 0
+          "citations": 1
         },
         {
           "id": "4453fa615310eef86ae3",
@@ -131,6 +131,19 @@
           "publication_url": "https://www.scopus.com/sourceid/12166",
           "author_order": "5 of 6",
           "creator": "Owen L.",
+          "citations": 0
+        },
+        {
+          "id": "4a26f5c23564b7a59bd8",
+          "title": "BIFURCATION ANALYSIS OF A VIRUS TRANSMISSION MODEL CONSIDERING THE BASIC REPRODUCTION NUMBER AND DENGUE VIRUS TRANSMISSION RATE IN SOUTH LAMPUNG",
+          "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-105056167475&origin=resultslist",
+          "year": 2026,
+          "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6774905",
+          "classification": "Q4 as Journal",
+          "publication": "Far East Journal of Mathematical Sciences",
+          "publication_url": "https://www.scopus.com/sourceid/17900156722",
+          "author_order": "0 of 3",
+          "creator": "Putra G.",
           "citations": 0
         }
       ]
@@ -467,11 +480,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:33.469245Z"
+      "checked_at": "2026-12-02T15:41:39.639249Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:37.362161Z"
+      "checked_at": "2026-12-02T15:41:43.224138Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -481,19 +494,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:41.292513Z"
+      "checked_at": "2026-12-02T15:41:47.757025Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:46.792320Z"
+      "checked_at": "2026-12-02T15:41:51.605332Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:51.324230Z"
+      "checked_at": "2026-12-02T15:41:55.902232Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:26:55.577233Z"
+      "checked_at": "2026-12-02T15:42:00.364992Z"
     }
   },
   "manual_baseline": {

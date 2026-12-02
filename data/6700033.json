@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-15T23:30:03.862390Z",
+  "generated_at": "2026-12-02T15:44:59.346631Z",
   "source": {
     "service": "SINTA - Science and Technology Index",
     "profile_url": "https://sinta.kemdiktisaintek.go.id/authors/profile/6700033?view=books",
@@ -37,18 +37,18 @@
       }
     ],
     "scores": {
-      "SINTA Score Overall": 202,
+      "SINTA Score Overall": 222,
       "SINTA Score 3Yr": 108,
       "Affil Score": 0,
       "Affil Score 3Yr": 0
     },
-    "sinta_score_overall": 202,
+    "sinta_score_overall": 222,
     "sinta_score_3yr": 108,
     "affil_score": 0,
     "affil_score_3yr": 0
   },
   "profile_status": {
-    "checked_at": "2026-11-15T23:30:03.862390Z",
+    "checked_at": "2026-12-02T15:44:59.346631Z",
     "sinta_score_overall_present": true,
     "subjects_present": true
   },
@@ -415,7 +415,7 @@
           "year": 2026,
           "source_page": "https://sinta.kemdiktisaintek.go.id/authors/profile/6700033?view=books",
           "category": "BUKU AJAR",
-          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; Editor: Mira Mustika",
+          "authors": "Dewi Suhika, Lutfi Mardianto, Nela Rizka, Werry Febrianti ; editor, Mira Mustika, Harits Setyawan",
           "publisher": "Itera Press",
           "isbn": "9786347903792"
         }
@@ -425,11 +425,11 @@
   "collection_status": {
     "scopus": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:44.060222Z"
+      "checked_at": "2026-12-02T15:44:49.022052Z"
     },
     "garuda": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:47.954418Z"
+      "checked_at": "2026-12-02T15:44:50.999111Z"
     },
     "google_scholar": {
       "status": "not_provided"
@@ -439,19 +439,19 @@
     },
     "researches": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:51.727399Z"
+      "checked_at": "2026-12-02T15:44:53.062207Z"
     },
     "community_services": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:29:55.622727Z"
+      "checked_at": "2026-12-02T15:44:54.885674Z"
     },
     "iprs": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:00.008321Z"
+      "checked_at": "2026-12-02T15:44:57.380287Z"
     },
     "books": {
       "status": "ok",
-      "checked_at": "2026-11-15T23:30:03.862390Z"
+      "checked_at": "2026-12-02T15:44:59.346631Z"
     }
   },
   "manual_baseline": {
